@@ -1,0 +1,24 @@
+# KOVA Core settings. Most settings can also be changed in /kova.
+features:
+  ec: true
+  craft: true
+  fly: true
+  sign: true
+  spawner: true
+  spawner-admin: true
+  admin-gui: true
+messages:
+  prefix: '&8[&bKOVA&8] '
+  no-permission: '&cYou do not have permission.'
+  disabled: '&cThis feature is currently disabled.'
+spawners:
+  available-types:
+    - ZOMBIE
+    - SKELETON
+    - CREEPER
+    - SPIDER
+    - BLAZE
+    - IRON_GOLEM
+    - PIG
+    - COW
+    - SLIME
